@@ -1,13 +1,29 @@
 # Changelog
 
+## 0.6.0 - 2026-12-11
+
+### What's Changed
+
+* \[ImgBot\] Optimize images by [@imgbot](https://github.com/imgbot)\[bot\] in https://github.com/bavix/.github/pull/38
+* Bump actions/checkout from 6 to 7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/39
+* Bump actions/setup-node from 6 to 7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/40
+* Bump actions/setup-go from 6 to 7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/41
+* add support rust by [@rez1dent3](https://github.com/rez1dent3) in https://github.com/bavix/.github/pull/42
+
+### New Contributors
+
+* [@imgbot](https://github.com/imgbot)\[bot\] made their first contribution in https://github.com/bavix/.github/pull/38
+
+**Full Changelog**: https://github.com/bavix/.github/compare/0.5.0...0.6.0
+
 ## 0.5.0 - 2026-03-19
 
 ### What's Changed
 
-* Bump wangyoucao577/go-release-action from 1.53 to 1.54 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/32
-* Bump crazy-max/ghaction-import-gpg from 6 to 7 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/35
-* Bump dessant/lock-threads from 5 to 6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/34
-* Bump wangyoucao577/go-release-action from 1.54 to 1.55 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/33
+* Bump wangyoucao577/go-release-action from 1.53 to 1.54 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/32
+* Bump crazy-max/ghaction-import-gpg from 6 to 7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/35
+* Bump dessant/lock-threads from 5 to 6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/34
+* Bump wangyoucao577/go-release-action from 1.54 to 1.55 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/33
 * add new jobs by [@rez1dent3](https://github.com/rez1dent3) in https://github.com/bavix/.github/pull/36
 * Revert "add new jobs" by [@rez1dent3](https://github.com/rez1dent3) in https://github.com/bavix/.github/pull/37
 
@@ -17,9 +33,9 @@
 
 ### What's Changed
 
-* Bump actions/setup-node from 5 to 6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/30
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/29
-* Bump actions/checkout from 5 to 6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/31
+* Bump actions/setup-node from 5 to 6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/30
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/29
+* Bump actions/checkout from 5 to 6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/31
 
 **Full Changelog**: https://github.com/bavix/.github/compare/0.4.0...0.4.1
 
@@ -27,12 +43,12 @@
 
 ### What's Changed
 
-* Bump wangyoucao577/go-release-action from 1.51 to 1.52 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/23
-* Bump wangyoucao577/go-release-action from 1.52 to 1.53 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/24
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/25
-* Bump actions/setup-go from 5 to 6 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/27
-* Bump actions/setup-node from 4 to 5 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/28
-* Bump actions/checkout from 4 to 5 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/bavix/.github/pull/26
+* Bump wangyoucao577/go-release-action from 1.51 to 1.52 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/23
+* Bump wangyoucao577/go-release-action from 1.52 to 1.53 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/24
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/25
+* Bump actions/setup-go from 5 to 6 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/27
+* Bump actions/setup-node from 4 to 5 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/28
+* Bump actions/checkout from 4 to 5 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/bavix/.github/pull/26
 
 **Full Changelog**: https://github.com/bavix/.github/compare/0.3.3...0.4.0
 
