@@ -1,0 +1,18 @@
+name: rustfmt
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  rustfmt:
+    name: Rustfmt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions-rust-lang/setup-rust-toolchain@v2
+        with:
+          components: rustfmt
+      - run: cargo fmt --all --check
