@@ -5,7 +5,7 @@ on:
     inputs:
       nodejs:
         type: string
-        default: '20.x'
+        default: '24.x'
 
 jobs:
   units:
